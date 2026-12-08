@@ -23,12 +23,11 @@ The data is organized in the `sql_practice` schema with five tables:
 ├── README.md
 ├── SQL_PRACTICE.sql
 ├── SQL_Practice_Queries.md
-└── data/
-    ├── customers.csv
-    ├── products.csv
-    ├── employees.csv
-    ├── orders.csv
-    └── order_items.csv
+├── customers.csv
+├── products.csv
+├── employees.csv
+├── orders.csv
+└── order_items.csv
 ```
 
 ## SQL Skills Demonstrated
@@ -65,6 +64,6 @@ Revenue is calculated as quantity multiplied by unit price from `order_items`.
 
 ## Author
 Mantasha Idrisi 
-Mantasha Idrisi
+
 - GitHub: [github.com/imantasha](https://github.com/imantasha)
-- LinkedIn: [linkedin.com/in/imantasha](https://linkedin.com/in/imantasha)
+- LinkedIn:( https://www.linkedin.com/in/mantasha-idrisi-57656b1b3/)
